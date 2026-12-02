@@ -1,0 +1,23 @@
+# **PDF Studio (Module 4)**
+
+Tumhare **Creative Studio App** ka **Module 4**, yaani **PDF Studio**, ek kaafi powerful **PDF Editor** hai.
+
+Ye **pdf-lib** aur **pdf.js** ka use karke banaya gaya hai.
+
+Tumhare share kiye gaye **code** ke according, isme ye features available hain:
+
+## **Opening and Managing Files (PDF files kholna aur manage karna)**
+
+\- **Open or Replace PDF:** Tum koi bhi PDF open kar sakte ho, ya pehle se open PDF ko kisi doosri PDF se **replace** kar sakte ho.
+
+\- **Drag and Drop:** PDF file ko seedha workspace mein **drag karke drop** kar sakte ho.
+
+\- **Merge:** Multiple PDFs ko ek hi document mein **combine** kar sakte ho. Nayi PDFs ke pages current document ke end mein add ho jayenge. Uske baad tum pages ko drag karke unka **order change** kar sakte ho.
+
+\- **Split:** Ek PDF document ko apni desired page quantity ke according **multiple files** mein divide kar sakte ho. Jaise har file mein 5 pages rakhna.
+
+\- **Extract Pages:** Poori PDF ke bajaye sirf apne **selected pages** ko nayi PDF file mein extract kar sakte ho.
+
+\- **Password-Protected / Corrupted Files:** Agar PDF password-protected hai ya file corrupt hai, toh app usse **detect** karke tumhe uske baare mein bata dega.
+
+\- **Auto-Save Session:** App tumhara current session automatically **IndexedDB** mein save karta hai. Jab tum dobara app open karoge, toh tumhara previous session **restore** ho jayega.
